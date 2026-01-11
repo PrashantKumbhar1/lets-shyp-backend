@@ -1,0 +1,13 @@
+{
+  "name": "lets-shyp-backend",
+  "version": "1.0.0",
+  "description": "Hyperlocal booking & courier allocation backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.1"
+  }
+}
